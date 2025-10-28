@@ -28,7 +28,7 @@ else:
     while not finished:
         print(variableArray)
         print(valueArray)
-        print("Please select from the following list:\n swap Rx Ry; \n scale Rx y value to be scaled;\n add Rx Ry adds row x to row y;\n subtract Rx Ry subtracts row x from row y;\n finish;\n")
+        print("Please select from the following list:\n swap Rx Ry; \n scale Rx y value to be scaled;\n add Rx Ry adds row y to row x;\n subtract Rx Ry subtracts row y from row x;\n finish;\n")
         userInput = input("What would you like to do? ")
         userInput = userInput.split()
         if len(userInput) == 3:
